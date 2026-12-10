@@ -20,6 +20,7 @@ const required = {
   health: { fi: 'Allergiat', en: 'Allergies', ja: 'アレルギー' },
   parents: { fi: 'vanhemmille', en: 'for parents', ja: '保護者' },
   childDevice: { fi: 'Lapsen laite liitetään', en: 'child’s device is linked', ja: '子どもの端末は' },
+  recipeImport: { fi: 'Reseptin tuonti verkkosivulta', en: 'Importing a recipe from a web page', ja: 'レシピの取り込み' },
 };
 
 let missing = 0;
